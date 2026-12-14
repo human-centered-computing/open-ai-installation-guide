@@ -53,7 +53,7 @@ def build(check):
 <title>{title}</title><link rel="canonical" href="{BASE+path(lang)}">{alternate}
 <link rel="stylesheet" href="{pre}style.css"><script src="{pre}site.js" defer></script></head>
 <body><main><nav aria-label="{languages}">{nav}</nav>
-<header><p class="brand">HUMAN-CENTERED COMPUTING</p><h1>{title}</h1><p class="lead">{lead}</p></header>
+<header><p class="brand"><a href="https://github.com/human-centered-computing">Human-Centered Computing</a> · <a href="https://huggingface.co/human-centered-computing">Hugging Face</a></p><h1>{title}</h1><p class="lead">{lead}</p></header>
 <section aria-labelledby="start"><h2 id="start">{where}</h2><div class="grid">{instructions}</div></section>
 <section aria-labelledby="catalog"><h2 id="catalog">{catalog}</h2><p>{scope}</p>
 <div class="tools" hidden><label>{environment} <select id="profile"><option value="">{all_label}</option>{options}</select></label>

@@ -13,3 +13,6 @@ nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-block-end:1rem}
 nav a{display:block;padding:.3rem .7rem;border:1px solid #b5c6bb;border-radius:1rem;text-decoration:none;background:#fff}
 nav [aria-current=page]{background:#15362f;color:#fff;border-color:#15362f}
 html[dir=rtl] .brand{direction:ltr;text-align:right}
+header .brand a{color:inherit;text-transform:uppercase}
+header .brand a:hover{text-decoration-thickness:.16em}
+header .brand a:focus-visible{outline-color:#fff}
