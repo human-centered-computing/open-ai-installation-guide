@@ -1,0 +1,65 @@
+[
+  [
+    "Qwen3 1.7B GGUF",
+    "cpu",
+    "Apache-2.0",
+    "Modelek biçûk ji bo CPU. Pela Q8_0 nêzî 1,83 GB ye; hewcedariya RAM zêdetir e.",
+    "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
+  ],
+  [
+    "Qwen3 8B GGUF",
+    "mac",
+    "Apache-2.0",
+    "Bi Q4_K_M li ser CPU dest pê bikin; paşê lez û kalîteya bersivê test bikin.",
+    "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+  ],
+  [
+    "Qwen3 32B GGUF",
+    "mac",
+    "Apache-2.0",
+    "Li ser komputereke bi RAM zêde biceribînin. Dibe ku ji modelên biçûk hêdîtir be.",
+    "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
+  ],
+  [
+    "Mistral Small 3.2 24B",
+    "server",
+    "Apache-2.0",
+    "Hilbijarkeke navîn ji bo GPU; rêbera vLLM ya fermî heye.",
+    "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  [
+    "gpt-oss-20b",
+    "server",
+    "Apache-2.0",
+    "Model bi giraniyên vekirî ye, ne xizmeta ChatGPT ye. Bîrê li gorî dirêjahiya kontekstê bipîvin.",
+    "https://huggingface.co/openai/gpt-oss-20b"
+  ],
+  [
+    "gpt-oss-120b",
+    "server",
+    "Apache-2.0",
+    "Hilbijarkek ji bo GPU ya bihêz. Mînaka 80 GB bi karê xwe biceribînin.",
+    "https://huggingface.co/openai/gpt-oss-120b"
+  ],
+  [
+    "DeepSeek V4 Pro",
+    "server",
+    "Karta modelê kontrol bikin",
+    "Hilbijarkek ji bo çend GPUyan. Piştgiriya guhertoya modelê kontrol bikin.",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+  ],
+  [
+    "Kimi K2.6",
+    "server",
+    "Karta modelê kontrol bikin",
+    "Hilbijarkek ji bo çend GPUyan. Şertên bikaranîna saziyê û belavkirinê cuda kontrol bikin.",
+    "https://huggingface.co/moonshotai/Kimi-K2.6"
+  ],
+  [
+    "GLM-5.1",
+    "server",
+    "Karta modelê kontrol bikin",
+    "Hilbijarkek ji bo kod û plansaziyê bi çend GPUyan. Piştgiriya model û tokenizerê kontrol bikin.",
+    "https://huggingface.co/zai-org/GLM-5.1"
+  ]
+]

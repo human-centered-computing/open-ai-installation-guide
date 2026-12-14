@@ -1,0 +1,65 @@
+[
+  [
+    "Qwen3 1.7B GGUF",
+    "cpu",
+    "Apache-2.0",
+    "适合 CPU 入门。Q8_0 文件约 1.83 GB，实际需要更多内存。",
+    "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
+  ],
+  [
+    "Qwen3 8B GGUF",
+    "mac",
+    "Apache-2.0",
+    "先用 CPU 运行 Q4_K_M，再测试支持的加速与回答质量。",
+    "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+  ],
+  [
+    "Qwen3 32B GGUF",
+    "mac",
+    "Apache-2.0",
+    "可在大内存电脑上尝试；可能比小模型更慢。",
+    "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
+  ],
+  [
+    "Mistral Small 3.2 24B",
+    "server",
+    "Apache-2.0",
+    "中型 GPU 候选，提供官方 vLLM 指南。",
+    "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  [
+    "gpt-oss-20b",
+    "server",
+    "Apache-2.0",
+    "这是开放权重模型，不是 ChatGPT 服务。按所需上下文长度测量内存。",
+    "https://huggingface.co/openai/gpt-oss-20b"
+  ],
+  [
+    "gpt-oss-120b",
+    "server",
+    "Apache-2.0",
+    "高端 GPU 候选。请用实际负载验证官方的 80 GB 示例。",
+    "https://huggingface.co/openai/gpt-oss-120b"
+  ],
+  [
+    "DeepSeek V4 Pro",
+    "server",
+    "请查看模型卡",
+    "多 GPU 候选。请核实确切模型版本是否受支持。",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+  ],
+  [
+    "Kimi K2.6",
+    "server",
+    "请查看模型卡",
+    "多 GPU 候选。分别检查机构使用和再分发条款。",
+    "https://huggingface.co/moonshotai/Kimi-K2.6"
+  ],
+  [
+    "GLM-5.1",
+    "server",
+    "请查看模型卡",
+    "面向编程与规划的多 GPU 候选。请核实模型与分词器支持情况。",
+    "https://huggingface.co/zai-org/GLM-5.1"
+  ]
+]

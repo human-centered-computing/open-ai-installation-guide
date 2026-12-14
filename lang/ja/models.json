@@ -1,0 +1,65 @@
+[
+  [
+    "Qwen3 1.7B GGUF",
+    "cpu",
+    "Apache-2.0",
+    "CPU向けの小型モデルです。Q8_0ファイルは約1.83 GBですが、必要なRAMはそれ以上です。",
+    "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
+  ],
+  [
+    "Qwen3 8B GGUF",
+    "mac",
+    "Apache-2.0",
+    "CPU上のQ4_K_Mで始め、対応GPUの加速と回答品質を比較します。",
+    "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+  ],
+  [
+    "Qwen3 32B GGUF",
+    "mac",
+    "Apache-2.0",
+    "RAMの多いパソコンで試してください。小型モデルより遅い場合があります。",
+    "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
+  ],
+  [
+    "Mistral Small 3.2 24B",
+    "server",
+    "Apache-2.0",
+    "中規模のGPU候補です。公式のvLLMガイドがあります。",
+    "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  [
+    "gpt-oss-20b",
+    "server",
+    "Apache-2.0",
+    "重みが公開されたモデルで、ChatGPTサービスとは別です。予定する文脈長で必要メモリを測ります。",
+    "https://huggingface.co/openai/gpt-oss-20b"
+  ],
+  [
+    "gpt-oss-120b",
+    "server",
+    "Apache-2.0",
+    "高性能GPU向けの候補です。80 GBの公式例を実際の条件で確認してください。",
+    "https://huggingface.co/openai/gpt-oss-120b"
+  ],
+  [
+    "DeepSeek V4 Pro",
+    "server",
+    "モデルカードを確認",
+    "複数GPU向けの候補です。対象モデルのバージョンに対応しているか確認してください。",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+  ],
+  [
+    "Kimi K2.6",
+    "server",
+    "モデルカードを確認",
+    "複数GPU向けの候補です。組織内利用と再配布の条件を別々に確認してください。",
+    "https://huggingface.co/moonshotai/Kimi-K2.6"
+  ],
+  [
+    "GLM-5.1",
+    "server",
+    "モデルカードを確認",
+    "コードと計画向けの複数GPU候補です。モデルとトークナイザーの対応を確認します。",
+    "https://huggingface.co/zai-org/GLM-5.1"
+  ]
+]
