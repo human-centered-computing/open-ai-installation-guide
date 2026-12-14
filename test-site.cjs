@@ -6,6 +6,8 @@ for(const lang of langs){
  const html=fs.readFileSync(folder+'index.html','utf8');
  assert.match(html,new RegExp('<html lang="'+lang+'" dir="'+(lang==='ar'?'rtl':'ltr')+'"'));
  assert.match(html,/hreflang="x-default"/);
+ assert.ok(html.includes('href="https://github.com/human-centered-computing">Human-Centered Computing'));
+ assert.ok(html.includes('href="https://huggingface.co/human-centered-computing">Hugging Face'));
  assert.equal((html.match(/data-profile="/g)||[]).length,9);
  for (const target of langs) assert.ok(html.includes('hreflang="'+target+'"'));
  const data=JSON.parse(fs.readFileSync(folder+'models.json','utf8'));
