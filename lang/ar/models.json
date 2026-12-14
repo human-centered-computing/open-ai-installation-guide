@@ -1,0 +1,65 @@
+[
+  [
+    "Qwen3 1.7B GGUF",
+    "cpu",
+    "Apache-2.0",
+    "نموذج صغير للمعالج. حجم ملف Q8_0 نحو 1.83 غيغابايت؛ حاجته الفعلية للذاكرة أكبر.",
+    "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
+  ],
+  [
+    "Qwen3 8B GGUF",
+    "mac",
+    "Apache-2.0",
+    "ابدأ بملف Q4_K_M على المعالج ثم قارن التسريع المدعوم وجودة الإجابات.",
+    "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+  ],
+  [
+    "Qwen3 32B GGUF",
+    "mac",
+    "Apache-2.0",
+    "جرّبه على حاسوب بذاكرة كبيرة. قد يكون أبطأ من النماذج الأصغر.",
+    "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
+  ],
+  [
+    "Mistral Small 3.2 24B",
+    "server",
+    "Apache-2.0",
+    "نموذج متوسط لخادم رسومي مع دليل vLLM رسمي.",
+    "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  [
+    "gpt-oss-20b",
+    "server",
+    "Apache-2.0",
+    "أوزان مفتوحة وليس خدمة ChatGPT. قِس الذاكرة عند طول السياق المطلوب.",
+    "https://huggingface.co/openai/gpt-oss-20b"
+  ],
+  [
+    "gpt-oss-120b",
+    "server",
+    "Apache-2.0",
+    "مرشح لخادم قوي. تحقّق من مثال 80 غيغابايت في حملك الفعلي.",
+    "https://huggingface.co/openai/gpt-oss-120b"
+  ],
+  [
+    "DeepSeek V4 Pro",
+    "server",
+    "راجع بطاقة النموذج",
+    "مرشح لعدة بطاقات رسومية. تحقّق من دعم إصدار النموذج المحدد.",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+  ],
+  [
+    "Kimi K2.6",
+    "server",
+    "راجع بطاقة النموذج",
+    "مرشح لعدة بطاقات رسومية. راجع شروط الاستخدام المؤسسي وإعادة التوزيع.",
+    "https://huggingface.co/moonshotai/Kimi-K2.6"
+  ],
+  [
+    "GLM-5.1",
+    "server",
+    "راجع بطاقة النموذج",
+    "مرشح لعدة بطاقات للبرمجة والتخطيط. تحقّق من دعم النموذج ومجزّئ النص.",
+    "https://huggingface.co/zai-org/GLM-5.1"
+  ]
+]

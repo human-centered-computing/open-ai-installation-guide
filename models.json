@@ -1,11 +1,65 @@
 [
- ["Qwen3 1.7B GGUF","cpu","Apache-2.0","Docker veya yerel llama.cpp ile başlangıç. Q8_0 dosyası yaklaşık 1,83 GB; model dosyası boyutu toplam RAM ihtiyacı değildir.","https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"],
- ["Qwen3 8B GGUF","mac","Apache-2.0","Yerel Q4_K_M dosyasıyla önce CPU, sonra desteklenen GPU. Türkçe ve kanıtlı yanıtı kendi görevlerinizde ölçün.","https://huggingface.co/Qwen/Qwen3-8B-GGUF"],
- ["Qwen3 32B GGUF","mac","Apache-2.0","Yüksek RAM'li bilgisayarda CPU veya desteklenen karma CPU/GPU ile deneyin. Küçük modelden daha yavaş olabilir.","https://huggingface.co/Qwen/Qwen3-32B-GGUF"],
- ["Mistral Small 3.2 24B","server","Apache-2.0","Yerel GPU sunucusunda orta boy karşılaştırma adayı. Üretici vLLM yönergesini sunuyor.","https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"],
- ["gpt-oss-20b","server","Apache-2.0","Açık ağırlıklı model. Bellek ihtiyacını seçilen çalışma biçimi ve bağlamla ölçün; ChatGPT hizmeti değildir.","https://huggingface.co/openai/gpt-oss-20b"],
- ["gpt-oss-120b","server","Apache-2.0","Güçlü GPU sunucusu adayı. Model kartındaki 80 GB örneğini kendi eşzamanlılık ve bağlam ayarlarınızda doğrulayın.","https://huggingface.co/openai/gpt-oss-120b"],
- ["DeepSeek V4 Pro","server","Model kartındaki lisansa bakın","Çok GPU'lu kıyas adayı. Kurulum için tam modele destek veren çalıştırıcı sürümünü doğrulayın.","https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"],
- ["Kimi K2.6","server","Model kartındaki lisansa bakın","Çok GPU'lu kıyas adayı. Kurum içi kullanım ve yeniden dağıtım koşullarını lisans dosyasından ayrı kontrol edin.","https://huggingface.co/moonshotai/Kimi-K2.6"],
- ["GLM-5.1","server","Model kartındaki lisansa bakın","Kod ve planlama görevleri için çok GPU'lu kıyas adayı. Yerel sürümün model ve tokenizer desteğini doğrulayın.","https://huggingface.co/zai-org/GLM-5.1"]
+  [
+    "Qwen3 1.7B GGUF",
+    "cpu",
+    "Apache-2.0",
+    "A compact CPU starter. The Q8_0 file is about 1.83 GB; total RAM use is higher.",
+    "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF"
+  ],
+  [
+    "Qwen3 8B GGUF",
+    "mac",
+    "Apache-2.0",
+    "Start with Q4_K_M on CPU, then test supported acceleration and answer quality.",
+    "https://huggingface.co/Qwen/Qwen3-8B-GGUF"
+  ],
+  [
+    "Qwen3 32B GGUF",
+    "mac",
+    "Apache-2.0",
+    "Try it on a high-memory computer; it may run slower than smaller models.",
+    "https://huggingface.co/Qwen/Qwen3-32B-GGUF"
+  ],
+  [
+    "Mistral Small 3.2 24B",
+    "server",
+    "Apache-2.0",
+    "A mid-sized GPU candidate with an official vLLM guide.",
+    "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  [
+    "gpt-oss-20b",
+    "server",
+    "Apache-2.0",
+    "An open-weight model, not the ChatGPT service. Measure memory under your intended context length.",
+    "https://huggingface.co/openai/gpt-oss-20b"
+  ],
+  [
+    "gpt-oss-120b",
+    "server",
+    "Apache-2.0",
+    "A high-end GPU candidate. Validate the publisher's 80 GB example for your own workload.",
+    "https://huggingface.co/openai/gpt-oss-120b"
+  ],
+  [
+    "DeepSeek V4 Pro",
+    "server",
+    "Check the model card",
+    "A multi-GPU candidate. Verify support for the exact model release.",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+  ],
+  [
+    "Kimi K2.6",
+    "server",
+    "Check the model card",
+    "A multi-GPU candidate. Check institutional use and redistribution terms separately.",
+    "https://huggingface.co/moonshotai/Kimi-K2.6"
+  ],
+  [
+    "GLM-5.1",
+    "server",
+    "Check the model card",
+    "A multi-GPU candidate for coding and planning. Verify model and tokenizer support.",
+    "https://huggingface.co/zai-org/GLM-5.1"
+  ]
 ]

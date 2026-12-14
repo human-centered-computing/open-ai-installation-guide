@@ -8,3 +8,8 @@ article{background:#fff;border:1px solid #cad9ce;border-radius:1rem;padding:1.05
 article h3{margin:0}a{color:#005843;text-underline-offset:.18em}.tools{display:flex;flex-wrap:wrap;gap:1rem}
 label{font-weight:650;display:grid;gap:.2rem}input,select{font:inherit;padding:.4rem .55rem;border-radius:.35rem;border:1px solid #52766a;background:white;color:#15362f}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #067961;outline-offset:3px}
 .tag{color:#285b48;font-size:.85rem;font-weight:650}footer{border-top:1px solid #b5c6bb}
+[hidden]{display:none!important}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-block-end:1rem}
+nav a{display:block;padding:.3rem .7rem;border:1px solid #b5c6bb;border-radius:1rem;text-decoration:none;background:#fff}
+nav [aria-current=page]{background:#15362f;color:#fff;border-color:#15362f}
+html[dir=rtl] .brand{direction:ltr;text-align:right}
