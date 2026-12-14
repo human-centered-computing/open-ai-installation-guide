@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Açık Yapay Zekâ Kurulum Rehberi</title><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
+<body><main>
+<header><p class="brand">HUMAN-CENTERED COMPUTING</p><h1>Açık Yapay Zekâ<br>Kurulum Rehberi</h1>
+<p class="lead">Modeli kendi bilgisayarınızda veya kurum içi sunucunuzda çalıştırın. Donanıma, lisansa ve kullanım amacına göre bir başlangıç noktası seçin.</p></header>
+<section aria-labelledby="start"><h2 id="start">Nerede çalıştıracaksınız?</h2><div class="grid">
+<article><h3>Docker ve CPU</h3><p>Küçük bir GGUF modelle başlayın. Resmî imajı ve ağırlıkları önceden alın; dosya özetini doğrulayın. İlk denemeyi sentetik veriyle yapın.</p><a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md">llama.cpp Docker rehberi</a></article>
+<article><h3>Kişisel bilgisayar</h3><p>CPU ile başlangıç ölçümü alın. macOS’ta Metal’i yerel çalıştırıcıyla, Windows/Linux’ta kartınıza uygun arka uçla deneyin. Hızı ve yanıt kalitesini ayrı ölçün.</p><a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md">Yerel derleme ve GPU rehberi</a></article>
+<article><h3>Kurum içi GPU sunucusu</h3><p>Sürücüyü, model desteğini ve GPU belleğini doğrulayın. Ağırlıkları içeri alın; sadece kurum ağına açık bir servis kurun ve çevrimdışı testi yapın.</p><a href="https://docs.vllm.ai/en/latest/deployment/docker/">vLLM sunucu rehberi</a></article>
+</div></section>
+<section aria-labelledby="catalog"><h2 id="catalog">Model kataloğu</h2><p>İlk seçki; eksiksiz bir liste veya kalite sıralaması değildir. Ağırlığa ücretsiz erişim donanım ve işletim giderini ortadan kaldırmaz.</p>
+<div class="tools"><label>Çalışma ortamı <select id="profile"><option value="">Tümü</option><option value="cpu">Docker / CPU</option><option value="mac">Kişisel bilgisayar</option><option value="server">GPU sunucusu</option></select></label>
+<label>Model ara <input id="query" type="search" placeholder="Qwen, Mistral…"></label></div>
+<p role="status" id="count">Katalog yükleniyor…</p><div class="grid" id="cards"></div>
+<noscript><p>JavaScript kapalı. <a href="models.json">Model kayıtlarına doğrudan ulaşabilirsiniz.</a></p></noscript></section>
+<footer><p><strong>Lisans notu:</strong> Açık ağırlık, bütün sistemi veya eğitim sürecini yeniden üretmeye yetecek bilgilerin yayımlandığı anlamına gelmez. <a href="https://opensource.org/ai/open-source-ai-definition">OSI tanımı</a>. Kullanım ve dağıtım için her modelin kendi lisansını kontrol edin.</p><p>İlk sürüm: 14 Aralık 2026 · <a href="models.json">Makine okunabilir katalog</a></p></footer></main></body></html>
